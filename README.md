@@ -1,49 +1,63 @@
-# CRUD de Usuários em Console com Java
+# Console User Registry in Java · CRUD de Usuários em Console
 
-![Java](https://img.shields.io/badge/Java-23-blue.svg) ![Maven](https://img.shields.io/badge/Maven-4.0.0-red.svg)
+![Java](https://img.shields.io/badge/Java-23-blue.svg) ![Maven](https://img.shields.io/badge/Maven-red.svg)
 
-Aplicação de console desenvolvida em Java puro para realizar o gerenciamento completo de um cadastro de usuários. O projeto demonstra a manipulação de dados em memória (matrizes) e a persistência de informações em um arquivo de texto local (`bancoDeDados.txt`).
+[English](#english) · [Português](#português)
 
----
+## English
 
-## 🚀 Visão Geral das Funcionalidades
+Console application in plain Java to manage a user registry. Data is kept in memory in matrices and saved to a local text file (`bancoDeDados.txt`).
 
-* **Cadastro de Usuários:** Permite adicionar um ou mais novos usuários, informando Nome, Telefone e E-mail.
-* **Listagem Completa:** Exibe todos os usuários cadastrados em uma tabela formatada no console.
-* **Atualização de Dados:** Modifica as informações de um usuário existente a partir do seu ID.
-* **Exclusão de Usuários:** Remove o registro de um usuário do sistema, também selecionado pelo ID.
-* **Persistência de Dados:** Salva e carrega automaticamente todas as informações em um arquivo `bancoDeDados.txt`, garantindo que os dados não sejam perdidos entre as execuções do programa.
+### Features
 
----
+- Add one or more users (name, phone, email).
+- List all users in a formatted table.
+- Update a user by ID.
+- Delete a user by ID.
+- Data is saved to and loaded from `bancoDeDados.txt`, so nothing is lost between runs.
 
-## 🛠️ Tecnologias Utilizadas
+### Tech stack
 
-* **Java 23:** Linguagem principal do projeto, utilizando apenas bibliotecas nativas (`java.io` e `java.util`).
-* **Maven:** Utilizado para a estrutura do projeto e gerenciamento do build.
+Java 23 with only the standard library (`java.io`, `java.util`). Maven for the build.
 
----
+### Running
 
-## 🏃‍♀️ Como Rodar a Aplicação
+Requirements: JDK 23+ and Maven.
 
-1.  **Pré-requisitos:**
-    * Java JDK 23 ou superior.
-    * Apache Maven.
+```bash
+git clone https://github.com/vmordachini/cadastro-usuarios-procedural.git
+cd cadastro-usuarios-procedural
+mvn package
+java -jar target/CadastroDeUsuario-1.0-SNAPSHOT.jar
+```
 
-2.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/victormordachini/cadastro-usuarios-procedural.git](https://github.com/victormordachini/cadastro-usuarios-procedural.git)
-    cd cadastro-usuarios-procedural
-    ```
+You can also run `CadastroDeUsuario.java` straight from your IDE. The menu opens in the console, and `bancoDeDados.txt` is created in your user's home folder.
 
-3.  **Execute a aplicação:**
-    * Você pode executar a classe `CadastroDeUsuario.java` diretamente pela sua IDE.
-    * Ou, para criar um executável `.jar`, utilize o Maven:
-        ```bash
-        mvn package
-        ```
-    * Após o build, execute o arquivo JAR gerado na pasta `target`:
-        ```bash
-        java -jar target/CadastroDeUsuario-1.0-SNAPSHOT.jar
-        ```
+## Português
 
-4.  A aplicação será iniciada no seu console, exibindo o menu de opções. O arquivo `bancoDeDados.txt` será criado automaticamente no diretório do seu usuário.
+Aplicação de console em Java puro para gerenciar um cadastro de usuários. Os dados ficam em memória em matrizes e são salvos em um arquivo de texto local (`bancoDeDados.txt`).
+
+### Funcionalidades
+
+- Cadastrar um ou mais usuários (nome, telefone, e-mail).
+- Listar todos os usuários em uma tabela formatada.
+- Atualizar um usuário pelo ID.
+- Excluir um usuário pelo ID.
+- Os dados são salvos e carregados do `bancoDeDados.txt`, então nada se perde entre execuções.
+
+### Tecnologias
+
+Java 23 só com a biblioteca padrão (`java.io`, `java.util`). Maven para o build.
+
+### Como rodar
+
+Pré-requisitos: JDK 23+ e Maven.
+
+```bash
+git clone https://github.com/vmordachini/cadastro-usuarios-procedural.git
+cd cadastro-usuarios-procedural
+mvn package
+java -jar target/CadastroDeUsuario-1.0-SNAPSHOT.jar
+```
+
+Também dá para rodar `CadastroDeUsuario.java` direto pela IDE. O menu abre no console e o `bancoDeDados.txt` é criado na pasta do seu usuário.
